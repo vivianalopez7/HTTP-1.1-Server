@@ -1,0 +1,5 @@
+HTTP/1.1 200 OK
+Content-Length: 50
+
+GET: /headers HTTP/1.1
+Val: GET /headers HTTP/1.1
